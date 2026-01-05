@@ -1,3 +1,7 @@
+# Dockerfile for Book Service
+# Multi-stage build for optimized image
+# Author: CHAKRA Hossam
+
 FROM maven:3.9.9-eclipse-temurin-21 AS build
 WORKDIR /app
 COPY pom.xml .

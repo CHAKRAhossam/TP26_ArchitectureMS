@@ -5,13 +5,20 @@ import com.example.bookservice.service.BookService;
 import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
+/**
+ * REST Controller for Book microservice
+ * Containerized Spring Boot service with Docker
+ * @author CHAKRA Hossam
+ */
 @RestController
 @RequestMapping("/api/books")
 public class BookController {
     private final BookService service;
 
+    /** Constructor injection for service dependency */
     public BookController(BookService service) { this.service = service; }
 
+    /** Retrieve all books from database */
     @GetMapping
     public List<Book> all() { return service.all(); }
 
